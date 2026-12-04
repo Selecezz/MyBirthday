@@ -45,14 +45,17 @@ html,body{
     justify-content: center;
     flex-wrap: warp;
     display: flex;
-    gap: 1rem;
+    gap: 0.55rem;
+    width:100%;
+    max-width:460px;
 }
 .unit{
-    border:1px solid rgba(255, 255, 255,0.15);
+    border:1px solid rgba(255, 255, 255,0.12);
     border-radius:0.8rem;
-    padding:1rem 0.8rem;
+    padding:0.85rem 0.35rem;
     text-align: center;
-    min-width: 76px;
+    min-width: 0;
+    flex:1 1 0;
 }
 .number{
     display: block;
