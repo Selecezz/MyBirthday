@@ -66,12 +66,12 @@ html,body{
     font-variant-numeric: tabular-nums;
     font-size: clamp(1.6rem, 6vw, 2.2rem);
 }
-.label{
-    display: block;
-    margin-top:0.35rem;
-    font-size: 1rem;
-    color: var(--white);
-    opacity:75%;
+.label {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: clamp(0.58rem, 2.2vw, 0.72rem);
+  color: var(--white);
+  opacity: 0.75;
 }
 .celebrate{
     font-size:3em;
